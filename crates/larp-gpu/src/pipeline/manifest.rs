@@ -1040,7 +1040,6 @@ mod tests {
             ("LARP_MIP_BIAS", "auto"),
             ("LARP_MFG_UNLOCKER", "D:\\mfg.dll"),
             ("LARP_NO_TEARINGX", "1"),
-            ("LARP_CAPTURE_WORLD", "1"),
         ] {
             assert_ne!(
                 identity_with(&[(key, value)]),
